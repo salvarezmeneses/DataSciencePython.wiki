@@ -1,9 +1,9 @@
  :octocat: 
  :earth_americas:
- 
+  
 # Welcome to the DataSciencePython wiki!
 
-> Math Operations
+## Math Operations
 * Addition: + 
 * Substraction: -
 * Multiplication: * 
@@ -12,18 +12,33 @@
 * Modulo: % 
 `example`
 
-
 Comments: # 
 
->summary of variables.
-*Variables 
-*Variable Assigment                      
-*Case sensitive       
-   + Distingue mayúsculas y minúsculas.
-*Not capitalized 
-   +  No capitalizado                              
-To know type of variable: type() 
-Strings: " " o ' '. The symbol + attaches two strings 
+## Resumen de variables.
+**Variables:** Una variable es un nombre que se refiere a un valor.
+
+* _Asignación de variable:_ se hace con el símbolo #
+```css
+# Este es un ejemplo de un comentario
+```                       
+* _Case sensitive:_ Significa que Python Distingue mayúsculas y minúsculas para el nombre de una variable.
+ > lo anterior significa que x es diferente de X 
+ > Si asumimos un valor para x (x minúscula) y luego llamamos X (x mayúscula), veremos el siguiente mensaje de error:
+
+```css
+>>>x=2
+>>>X
+Traceback (most recent call last):
+       File "<pyshell#1>", line 1, in <module>
+           X
+       NameError: name 'X' is not defined 
+```   
+
+
+* Para saber el tipo de variable: type() 
+
+* Strings: " " o ' '. The symbol + attaches two strings
+ 
 Boolean: True o False  
 Converts to string: Str() 
 Converts to int: int() 
