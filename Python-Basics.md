@@ -3,6 +3,26 @@
   
 # Welcome to the DataSciencePython wiki!
 
+## Python Basics
+* estas notas de python son especificas para ciencia de datos.
+
+¿Que aprenderá?
+* Almacenamiento de datos (Store Data).
+* Manipulación de datos   (Manipulate data).
+* Herramientas para Análisis de datos. (tools data analysis)
+
+* IPYTHON SHELL.
+
+* CONCEPTO DE SHELL: 
+  In informática un Shell es una pantalla(interfaz) que interpreta comandos.
+  Dependiendo del tipo de interfaz que empleen, los shells pueden ser:
+
+** De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos),
+** Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario),
+
+
+
+
 ## Math Operations
 * Addition: + 
 * Substraction: -
