@@ -44,22 +44,22 @@ Traceback (most recent call last):
 
 * int: Número entero con precisión fija. ejemplo: 42
 
-* 
+* float: Los números con un punto decimal ejemplo: 3.1416
  
 * Boolean: True o False  
 
 ## Conversión de unidades.
    Se usan funciones
 
-convertir a string: Str() 
-Convertir a int:    int() 
-Convertir a float:  float() 
-Convertir a bool:   bool() 
+* convertir a string: Str() 
+* Convertir a int:    int() 
+* Convertir a float:  float() 
+* Convertir a bool:   bool() 
  
-## Lists 
-*Are created with: [ ] 
-*Collection of numbers 
-*Can hold different types of variables 
+## Listas
+* Son creadas con: [ ] 
+* son Collection of numbers 
+* Can hold different types of variables 
 *Lists can contain lists 
 *Zero-based index (starts in 0) 
 Indexes can be -, they start from the ending 
