@@ -13,18 +13,18 @@
 * Manipulación de datos   (Manipulate data).
 * Herramientas para Análisis de datos. (tools data analysis)
 
-** Ipython Shell**
+**Ipython Shell**
 
 * Concepto de shell: 
-  In informática un Shell es una pantalla(interfaz) que interpreta comandos.
+  En informática un Shell es una pantalla(interfaz) que interpreta comandos.
   Dependiendo del tipo de interfaz que empleen, los shells pueden ser:
 
- > De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos),
- > Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario),
+ * >De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos).
+ * >Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario).
 
+## IPython 
 
-
-
+* es un shell interactivo que añade funcionalidades extra al modo interactivo incluido con Python, como resaltado de líneas y errores mediante colores
 
 
 ## Math Operations
@@ -57,7 +57,6 @@ Traceback (most recent call last):
            X
        NameError: name 'X' is not defined 
 ```   
-
 
 * Para saber el tipo de variable: type() 
 
