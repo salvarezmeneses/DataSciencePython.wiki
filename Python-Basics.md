@@ -3,10 +3,12 @@
   
 # Welcome to the DataSciencePython wiki!
 
-## Python Basics
+# Python Basics
+
+##  Generalidades.
 * estas notas de python son especificas para ciencia de datos.
 
-¿Que aprenderá?
+*** ¿Que aprenderá?**
 * Almacenamiento de datos (Store Data).
 * Manipulación de datos   (Manipulate data).
 * Herramientas para Análisis de datos. (tools data analysis)
