@@ -37,16 +37,26 @@ Traceback (most recent call last):
 
 * Para saber el tipo de variable: type() 
 
+## Tipos de datos.
+
 * Strings: es texto que va entre " " ó ' '  
   El simbolo + une dos strings
+
+* int: Número entero con precisión fija. ejemplo: 42
+
+* 
  
-Boolean: True o False  
-Converts to string: Str() 
-Converts to int: int() 
-Converts to float: float() 
-Converts to bool: bool() 
+* Boolean: True o False  
+
+## Conversión de unidades.
+   Se usan funciones
+
+convertir a string: Str() 
+Convertir a int:    int() 
+Convertir a float:  float() 
+Convertir a bool:   bool() 
  
->Lists 
+## Lists 
 *Are created with: [ ] 
 *Collection of numbers 
 *Can hold different types of variables 
