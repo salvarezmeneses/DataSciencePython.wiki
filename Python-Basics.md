@@ -8,19 +8,21 @@
 ##  Generalidades.
 * estas notas de python son especificas para ciencia de datos.
 
-*** ¿Que aprenderá?**
+**¿Que aprenderá?**
 * Almacenamiento de datos (Store Data).
 * Manipulación de datos   (Manipulate data).
 * Herramientas para Análisis de datos. (tools data analysis)
 
-* IPYTHON SHELL.
+** Ipython Shell**
 
-* CONCEPTO DE SHELL: 
+* Concepto de shell: 
   In informática un Shell es una pantalla(interfaz) que interpreta comandos.
   Dependiendo del tipo de interfaz que empleen, los shells pueden ser:
 
-** De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos),
-** Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario),
+ > De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos),
+ > Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario),
+
+
 
 
 
