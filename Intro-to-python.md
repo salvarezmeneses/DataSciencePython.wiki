@@ -37,7 +37,8 @@ Traceback (most recent call last):
 
 * Para saber el tipo de variable: type() 
 
-* Strings: " " o ' '. The symbol + attaches two strings
+* Strings: es texto que va entre " " ó ' '  
+  El simbolo + une dos strings
  
 Boolean: True o False  
 Converts to string: Str() 
@@ -45,7 +46,6 @@ Converts to int: int()
 Converts to float: float() 
 Converts to bool: bool() 
  
-
 >Lists 
 *Are created with: [ ] 
 *Collection of numbers 
