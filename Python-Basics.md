@@ -25,14 +25,13 @@ Es un lenguaje de programación que tiene como filosofía que su sintaxis sea se
  * >De líneas texto (CLI, Command-Line Interface, interfaz de línea de comandos).
  * >Gráficos (GUI, Graphical User Interface, interfaz gráfica de usuario).
 
-## IPython 
+**IPython** 
 
 * es un shell interactivo que añade funcionalidades extra al modo interactivo incluido con Python, como resaltado de líneas y errores mediante colores
 
+![Texto alternativo](/Users/stefany/Desktop/sol.jpg)
 
-![](/Users/stefany/Desktop/1.png)
-
-## Math Operations
+## Operaciones Matemàticas
 * Addition: + 
 * Substraction: -
 * Multiplication: * 
