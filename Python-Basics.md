@@ -5,6 +5,9 @@
 
 # Python Basics
 
+## ¿Que es python?
+Es un lenguaje de programación que tiene como filosofía que su sintaxis sea sencilla y cercana al lenguaje natural. Por tanto es un lenguaje recomendado para iniciar a programar.
+
 ##  Generalidades.
 * estas notas de python son especificas para ciencia de datos.
 
@@ -15,7 +18,7 @@
 
 **Ipython Shell**
 
-* Concepto de shell: 
+**Concepto de shell**: 
   En informática un Shell es una pantalla(interfaz) que interpreta comandos.
   Dependiendo del tipo de interfaz que empleen, los shells pueden ser:
 
@@ -26,6 +29,8 @@
 
 * es un shell interactivo que añade funcionalidades extra al modo interactivo incluido con Python, como resaltado de líneas y errores mediante colores
 
+
+![](/Users/stefany/Desktop/1.png)
 
 ## Math Operations
 * Addition: + 
