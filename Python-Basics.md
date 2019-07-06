@@ -4,9 +4,7 @@
 
 # Welcome to the DataSciencePython wiki!
 
-<img src="1.png"
-     alt="Markdown Monster icon"
-     style="float: left; margin-right: 10px;" />
+![](https://www.google.com.co/url?sa=i&source=images&cd=&ved=2ahUKEwjH49-l3aDjAhVFmlkKHV3wDUIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.facebook.com%2Ffreyathefox%2F&psig=AOvVaw3nKt_j9grP1nkIwrRCBGbG&ust=1562517458853135)
 
 # Python Basics
 
