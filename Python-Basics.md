@@ -1,5 +1,7 @@
  :octocat: 
  :earth_americas:
+
+
   
 # Welcome to the DataSciencePython wiki!
 
@@ -29,7 +31,6 @@ Es un lenguaje de programación que tiene como filosofía que su sintaxis sea se
 
 * es un shell interactivo que añade funcionalidades extra al modo interactivo incluido con Python, como resaltado de líneas y errores mediante colores
 
-![Texto alternativo](/Users/stefany/Desktop/sol.jpg)
 
 ## Operaciones Matemàticas
 * Addition: + 
@@ -37,7 +38,7 @@ Es un lenguaje de programación que tiene como filosofía que su sintaxis sea se
 * Multiplication: * 
 * Division: / 
 * Exponents: ** 
-* Modulo: % 
+* Modulo: % modulo es lo que queda de la division 
 `example`
 
 Comments: # 
