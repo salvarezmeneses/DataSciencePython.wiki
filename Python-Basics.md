@@ -1,8 +1,12 @@
  :octocat: 
  :earth_americas:
-
+![](1.png)
 
 # Welcome to the DataSciencePython wiki!
+
+<img src="1.png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
 
 # Python Basics
 
