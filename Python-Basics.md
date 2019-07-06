@@ -2,13 +2,19 @@
  :earth_americas:
 
 
-  
 # Welcome to the DataSciencePython wiki!
 
 # Python Basics
 
 ## ¿Que es python?
-Es un lenguaje de programación que tiene como filosofía que su sintaxis sea sencilla y cercana al lenguaje natural. Por tanto es un lenguaje recomendado para iniciar a programar.
+Es un lenguaje de programación que tiene como filosofía que su sintaxis sea sencilla y cercana al lenguaje natural. 
+
+## Algunos datos sobre Python
+ * Python fue creado a finales de los ochenta por Guido van Rossum
+ * Posee una licencia de codigo abierto denominada Python Software Foundation License.
+ * sistema operativo; es multiplataforma.
+ * su nombre proviene Los Monty Python, un grupo británico de humoristas de los años 1960 y 1970 en Inglaterra.
+ * la extensión de un archivo en python es .py
 
 ##  Generalidades.
 * estas notas de python son especificas para ciencia de datos.
