@@ -1,22 +1,35 @@
 ## Listas
+
 * Son creadas con: [ ] 
 * son Collection of numbers 
 * Can hold different types of variables 
-*Lists can contain lists 
-*Zero-based index (starts in 0) 
-Indexes can be -, they start from the ending 
-List[start:end] selects index from start until end-1 (end is not included) 
-ex[:5] would select the first five elements 
-ex[1:5] would select from the second to the fifth Element 
-ex[-4:] would select the last four elements 
-ex[-2:-1] would select the second last element 
-To subset lists of lists: ex[list index][element index] 
-Adding new elements to list: ex+[new element] 
-Deleting from list: del(ex[element]) 
-Copying list x 
-y=x only copies de reference that points to a list in memory, every change to y changes x too. (reference-based copy) 
-y=list(x) or y=x[:] points to a new list in memory. Changes in y does not change x (explicit copy) 
-In lists you can change, add and remove. Doing math Operations over the entire collection can be problematic 
+* Lists can contain lists 
+* Zero-based index (starts in 0) 
+* Indexes can be -, they start from the ending 
+
+''' se requiere Almacenar la altura de todos los integrantes de la familia
+
+Heigth = 1.73
+Heigth = 1.68
+Heigth = 1.71
+Heigth = 1.89
+
+Inconveniente = una variable no puede almacenar varios ''' 
+
+
+* List[start:end] selects index from start until end-1 (end is not included) 
+* ex[:5] would select the first five elements 
+* ex[1:5] would select from the second to the fifth Element 
+* ex[-4:] would select the last four elements 
+* ex[-2:-1] would select the second last element 
+* To subset lists of lists: ex[list index][element index] 
+
+* Adding new elements to list: ex+[new element] 
+* Deleting from list: del(ex[element]) 
+* Copying list x 
+* y=x only copies de reference that points to a list in memory, every change to y changes x too. (reference-based copy) 
+* y=list(x) or y=x[:] points to a new list in memory. Changes in y does not change x (explicit copy) 
+* In lists you can change, add and remove. Doing math Operations over the entire collection can be problematic 
  
 ; is used to place commands on the same line 
  
