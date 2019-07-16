@@ -7,14 +7,18 @@
 * Zero-based index (starts in 0) 
 * Indexes can be -, they start from the ending 
 
-''' se requiere Almacenar la altura de todos los integrantes de la familia
+
+```css
+se requiere Almacenar la altura de todos los integrantes de la familia
 
 Heigth = 1.73
 Heigth = 1.68
 Heigth = 1.71
 Heigth = 1.89
 
-Inconveniente = una variable no puede almacenar varios ''' 
+Inconveniente = una variable no puede almacenar varios
+``` 
+
 
 
 * List[start:end] selects index from start until end-1 (end is not included) 
