@@ -16,7 +16,7 @@ Heigth = 1.68
 Heigth = 1.71
 Heigth = 1.89
 
-Inconveniente = una variable no puede almacenar varios
+Inconveniente = una variable no puede almacenar varios valores.
 ``` 
 
 
