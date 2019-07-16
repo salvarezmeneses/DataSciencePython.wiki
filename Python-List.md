@@ -1,12 +1,10 @@
 ## Listas
 
+* Una lista es un tipo de dato contenedor (puede contener diferentes tipos de variables)
 * Son creadas con: [ ] 
-* son Collection of numbers 
-* Can hold different types of variables 
-* Lists can contain lists 
-* Zero-based index (starts in 0) 
-* Indexes can be -, they start from the ending 
-
+* Las Listas pueden contener listas. 
+* Índice de base cero(inicia in 0) 
+* Los indices pueden empezar desde el final usando -
 
 ```css
 se requiere Almacenar la altura de todos los integrantes de la familia
@@ -18,8 +16,7 @@ Heigth = 1.89
 
 Inconveniente = una variable no puede almacenar varios valores.
 ``` 
-
-
+Sintaxis
 
 * List[start:end] selects index from start until end-1 (end is not included) 
 * ex[:5] would select the first five elements 
