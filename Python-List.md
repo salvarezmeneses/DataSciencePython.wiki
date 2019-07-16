@@ -23,6 +23,24 @@ Sintaxis
 * ex[1:5] would select from the second to the fifth Element 
 * ex[-4:] would select the last four elements 
 * ex[-2:-1] would select the second last element 
+
+
+a = "is"
+b = "nice"
+my_list = ["my", "list", a, b]
+
+```css
+se requiere Almacenar la altura de todos los integrantes de la familia
+
+Heigth = 1.73
+Heigth = 1.68
+Heigth = 1.71
+Heigth = 1.89
+
+Inconveniente = una variable no puede almacenar varios valores.
+``` 
+
+
 * To subset lists of lists: ex[list index][element index] 
 
 * Adding new elements to list: ex+[new element] 
