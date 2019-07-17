@@ -16,6 +16,11 @@ Heigth = 1.89
 
 Inconveniente = una variable no puede almacenar varios valores.
 ``` 
+
+```css
+# Listas Válidas.
+[1, 3, 4, 2] B. [[1, 2, 3], [4, 5, 7]] C. [1 + 2, "a" * 5, 3]
+``` 
 Sintaxis
 
 * List[start:end] selects index from start until end-1 (end is not included) 
@@ -29,16 +34,7 @@ a = "is"
 b = "nice"
 my_list = ["my", "list", a, b]
 
-```css
-se requiere Almacenar la altura de todos los integrantes de la familia
 
-Heigth = 1.73
-Heigth = 1.68
-Heigth = 1.71
-Heigth = 1.89
-
-Inconveniente = una variable no puede almacenar varios valores.
-``` 
 
 
 * To subset lists of lists: ex[list index][element index] 
