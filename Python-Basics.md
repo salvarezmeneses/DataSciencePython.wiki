@@ -4,7 +4,7 @@
 
 # Welcome to the DataSciencePython wiki!
 
-![](https://github.com/salvarezmeneses/DataSciencePython/blob/master/0..png?raw=true)
+![](https://github.com/salvarezmeneses/DataSciencePython/blob/master/python-logo.png?raw=true)
 
 # Python Basics
 
