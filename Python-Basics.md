@@ -8,15 +8,15 @@
 
 # Python Basics
 
-## ¿Que es python?
+## ¿Que es Python?
 Es un lenguaje de programación que tiene como filosofía que su sintaxis sea sencilla y cercana al lenguaje natural. 
 
 ## Algunos datos sobre Python
  * Python fue creado a finales de los ochenta por Guido van Rossum
- * Posee una licencia de codigo abierto denominada Python Software Foundation License.
- * sistema operativo; es multiplataforma.
+ * Posee una licencia de código abierto denominada Python Software Foundation License.
  * su nombre proviene Los Monty Python, un grupo británico de humoristas de los años 1960 y 1970 en Inglaterra.
  * la extensión de un archivo en python es .py
+ * sistema operativo; es multiplataforma.
 
 ##  Generalidades.
 * estas notas de python son especificas para ciencia de datos.
